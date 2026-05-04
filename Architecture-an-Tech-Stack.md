@@ -50,27 +50,49 @@ Both services run inside Docker containers orchestrated by Docker Compose. The f
 ## Frontend Structure
 frontend/src/
 ├── pages/
+
 │   ├── Dashboard.jsx          # Landing page with all 9 module cards
+
 │   ├── Module01.jsx           # AI Phishing Lab
+
 │   ├── Module02.jsx           # Prompt Injection
+
 │   ├── Module03.jsx           # Ransomware Chain
+
 │   ├── Module04.jsx           # Identity Threats
+
 │   ├── Module05.jsx           # Supply Chain
+
 │   ├── Module06.jsx           # IoT Attack Mapper
+
 │   ├── Module07.jsx           # Smart Home Pivot
+
 │   ├── Module08.jsx           # Wearable Biometrics
+
 │   ├── Module09.jsx           # Agentic AI
+
 │   └── MoltbookFeed.jsx       # Live AI agent feed
+
 ├── context/
+
 │   └── SimulationContext.jsx  # Cross-module pending simulation state
+
 ├── components/
+
 │   ├── ModuleHeader.jsx       # Reusable module header with severity badges
+
 │   ├── StatCard.jsx           # Stat display card
+
 │   ├── Terminal.jsx           # Streaming terminal output
+
 │   └── DefenseBox.jsx         # Green defense playbook box
+
 ├── App.jsx                    # Router + nav config
+
 ├── main.jsx                   # ReactDOM entry point + providers
+
 └── index.css                  # Global dark theme styles
+
 ---
 
 ## Backend API Endpoints
