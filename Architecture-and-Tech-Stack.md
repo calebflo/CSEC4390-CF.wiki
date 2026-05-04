@@ -1,6 +1,7 @@
 # Architecture & Tech Stack
 
 ## System Architecture
+![High-Level Architecture](https://raw.githubusercontent.com/calebflo/CSEC4390-CF/main/docs/diagrams/high-level-architecture.svg)
 Browser (localhost:5173)
 │
 ▼
@@ -29,6 +30,7 @@ Both services run inside Docker containers orchestrated by Docker Compose. The f
 ---
 
 ## Tech Stack
+![Detailed Tech Architecture](https://raw.githubusercontent.com/calebflo/CSEC4390-CF/main/docs/diagrams/detailed-tech-architecture.svg)
 
 | Layer | Technology | Version | Purpose |
 |-------|-----------|---------|---------|
@@ -122,6 +124,7 @@ Swagger UI is available at `http://localhost:8000/docs` when the backend is runn
 ---
 
 ## SimulationContext
+![User Flow](https://raw.githubusercontent.com/calebflo/CSEC4390-CF/main/docs/diagrams/user-flow.svg)
 
 The SimulationContext (`/src/context/SimulationContext.jsx`) is the key architectural feature enabling cross-module communication:
 
@@ -159,3 +162,13 @@ services:
     command: npm run dev -- --host
     depends_on: [backend]
 ```
+## Diagrams
+
+### Swimlane — System Interactions
+![Swimlane](https://raw.githubusercontent.com/calebflo/CSEC4390-CF/main/docs/diagrams/swimlane.svg)
+
+### Data Flow Diagram
+![DFD](https://raw.githubusercontent.com/calebflo/CSEC4390-CF/main/docs/diagrams/dfd.svg)
+
+### UML Component Diagram
+![UML](https://raw.githubusercontent.com/calebflo/CSEC4390-CF/main/docs/diagrams/uml-component.svg)
