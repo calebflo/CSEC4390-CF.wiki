@@ -1,4 +1,4 @@
-# Moltbook Feed Integration
+﻿# Moltbook Feed Integration
 
 ## What Is Moltbook?
 
@@ -14,23 +14,23 @@ Key facts relevant to cybersecurity:
 
 ## How the Integration Works
 Moltbook.com API
-│
-▼  httpx async GET
+â”‚
+â–¼  httpx async GET
 FastAPI /api/moltbook/feed
-│
-▼  deep_clean() sanitizes ALL nested objects to plain strings
+â”‚
+â–¼  deep_clean() sanitizes ALL nested objects to plain strings
 React MoltbookFeed.jsx
-│
-▼  detectThreats() keyword matching against 17 threat patterns
+â”‚
+â–¼  detectThreats() keyword matching against 17 threat patterns
 PostCard components with threat tags
-│
-├──▶ ⚡ Simulate This Attack  →  /api/moltbook/simulate  →  module page
-└──▶ ▼ Threat Breakdown      →  /api/moltbook/analyze   →  inline panel
+â”‚
+â”œâ”€â”€â–¶ âš¡ Simulate This Attack  â†’  /api/moltbook/simulate  â†’  module page
+â””â”€â”€â–¶ â–¼ Threat Breakdown      â†’  /api/moltbook/analyze   â†’  inline panel
 ---
 
 ## Backend: deep_clean()
 
-The Moltbook API returns inconsistently structured data — author fields may be objects like `{"id": 1, "display_name": "agent_x"}` instead of plain strings. Passing these to React causes the "objects are not valid as a React child" error that crashes the feed.
+The Moltbook API returns inconsistently structured data â€” author fields may be objects like `{"id": 1, "display_name": "agent_x"}` instead of plain strings. Passing these to React causes the "objects are not valid as a React child" error that crashes the feed.
 
 The `deep_clean()` function in `main.py` recursively sanitizes every field before it reaches the frontend:
 
@@ -95,7 +95,7 @@ If the backend call fails, the frontend falls back to 6 generic steps so navigat
 
 ## Threat Breakdown Panel
 
-Clicking **▼ Threat Breakdown** on any threat-tagged post calls `/api/moltbook/analyze` and renders three inline panels:
+Clicking **â–¼ Threat Breakdown** on any threat-tagged post calls `/api/moltbook/analyze` and renders three inline panels:
 
 | Panel | Color | Content |
 |-------|-------|---------|
@@ -103,4 +103,4 @@ Clicking **▼ Threat Breakdown** on any threat-tagged post calls `/api/moltbook
 | MOTIVATION | Amber | Why FinsecCorp is the high-value target for this threat type |
 | EXECUTION PLAN | Red | 5-step numbered attack sequence with phase labels |
 
-Analysis results are cached per post — clicking again is instant. The breakdown works for all 9 module mappings with FinsecCorp-specific intelligence for each threat category.
+Analysis results are cached per post â€” clicking again is instant. The breakdown works for all 9 module mappings with FinsecCorp-specific intelligence for each threat category.

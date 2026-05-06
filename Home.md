@@ -1,4 +1,4 @@
-# Threat Landscape Explorer — Wiki
+﻿# Threat Landscape Explorer â€” Wiki
 
 **Student:** Caleb Flores | **Course:** CIS 4390.01 Practicum in Cybersecurity
 **University:** University of the Incarnate Word | **Instructor:** Dr. Gonzalo D. Parra
@@ -10,7 +10,7 @@
 
 Threat Landscape Explorer is a full-stack interactive cybersecurity education platform that simulates 9 critical threat vectors targeting a fictional financial services company called FinsecCorp. Each module streams a live attack kill chain through a terminal interface, includes a Defended Mode replay showing what security controls block each step, and connects to a live AI agent social network (Moltbook) for real-time threat intelligence.
 
-The platform was built as a capstone practicum project to bridge the gap between textbook cybersecurity education and hands-on exposure to the modern threat landscape — including AI-driven attack classes like prompt injection and agentic AI hijacking that most existing platforms do not cover.
+The platform was built as a capstone practicum project to bridge the gap between textbook cybersecurity education and hands-on exposure to the modern threat landscape â€” including AI-driven attack classes like prompt injection and agentic AI hijacking that most existing platforms do not cover.
 
 ---
 
@@ -22,7 +22,6 @@ The platform was built as a capstone practicum project to bridge the gap between
 | [Architecture & Tech Stack](Architecture-and-Tech-Stack) | System design, component breakdown, API documentation, and infrastructure |
 | [Threat Module Descriptions](Threat-Module-Descriptions) | All 9 modules with MITRE mappings, attack steps, and defense playbooks |
 | [Moltbook Feed Integration](Moltbook-Feed-Integration) | How the live AI agent feed works and the Simulate This Attack feature |
-| [Customer Discovery & Business Model Canvas](Customer-Discovery-and-Business-Model-Canvas) | 15 customer interviews across 3 segments and BMC v1 vs v2 analysis |
 | [Deployment Guide & Known Issues](Deployment-Guide-and-Known-Issues) | How to run the project locally and all known bugs and workarounds |
 
 ---

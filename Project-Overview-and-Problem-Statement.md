@@ -1,4 +1,4 @@
-# Project Overview & Problem Statement
+﻿# Project Overview & Problem Statement
 
 ## The Problem
 
@@ -6,9 +6,9 @@ Financial services organizations face a rapidly evolving threat landscape that m
 
 Specifically, three threat categories are severely underrepresented in existing tools:
 
-- **AI-powered social engineering** — LLM-generated spear-phishing campaigns that bypass SEGs at 91% rates
-- **Prompt injection and agentic AI attacks** — OWASP LLM01/LLM08 class attacks against enterprise AI assistants that have tool access to internal systems
-- **Non-traditional attack surfaces** — smart home IoT pivots, wearable biometric harvesting, and supply chain poisoning through AI agent coordination networks
+- **AI-powered social engineering** â€” LLM-generated spear-phishing campaigns that bypass SEGs at 91% rates
+- **Prompt injection and agentic AI attacks** â€” OWASP LLM01/LLM08 class attacks against enterprise AI assistants that have tool access to internal systems
+- **Non-traditional attack surfaces** â€” smart home IoT pivots, wearable biometric harvesting, and supply chain poisoning through AI agent coordination networks
 
 The result is that security students, CISOs, and fintech compliance officers enter high-stakes environments without having ever simulated or studied these attack patterns hands-on.
 
@@ -18,11 +18,11 @@ The result is that security students, CISOs, and fintech compliance officers ent
 
 Threat Landscape Explorer is an interactive cybersecurity education platform built specifically for the financial services sector. It provides:
 
-**9 interactive threat simulations** — each covering a distinct MITRE ATT&CK or OWASP technique with a streaming attack kill chain, Defended Mode replay, and defense playbook
+**9 interactive threat simulations** â€” each covering a distinct MITRE ATT&CK or OWASP technique with a streaming attack kill chain, Defended Mode replay, and defense playbook
 
-**Live AI agent threat intelligence** — a real-time feed from Moltbook.com (an AI agent social network acquired by Meta in March 2026) that monitors agent posts for cybersecurity threat correlations, with a Threat Breakdown panel showing objective, motivation, and execution plan for each tagged post
+**Live AI agent threat intelligence** â€” a real-time feed from Moltbook.com (an AI agent social network acquired by Meta in March 2026) that monitors agent posts for cybersecurity threat correlations, with a Threat Breakdown panel showing objective, motivation, and execution plan for each tagged post
 
-**Cross-module simulation context** — the Simulate This Attack feature on Moltbook posts navigates to the relevant module and auto-loads simulation steps derived from the live post content, demonstrating how real agent behavior maps to enterprise attack patterns
+**Cross-module simulation context** â€” the Simulate This Attack feature on Moltbook posts navigates to the relevant module and auto-loads simulation steps derived from the live post content, demonstrating how real agent behavior maps to enterprise attack patterns
 
 ---
 
@@ -45,7 +45,6 @@ Using a consistent fictional target makes simulations realistic and relatable wi
 2. Integrate live AI agent threat intelligence from Moltbook.com as a unique real-world data source
 3. Demonstrate defense-in-depth by pairing every attack simulation with a Defended Mode replay and 5-point playbook
 4. Deliver a production-ready application via Docker Compose with FastAPI backend and React frontend
-5. Complete all academic deliverables: 32 GitHub Issues, 106 story points, 7-page wiki, and 15 customer discovery interviews
 
 ---
 
@@ -53,7 +52,7 @@ Using a consistent fictional target makes simulations realistic and relatable wi
 
 | Field | Value |
 |-------|-------|
-| Course | CIS 4390.01 — Practicum in Cybersecurity |
+| Course | CIS 4390.01 â€” Practicum in Cybersecurity |
 | Institution | University of the Incarnate Word |
 | Instructor | Dr. Gonzalo D. Parra |
 | Semester | Spring 2026 |
