@@ -1,4 +1,4 @@
-﻿# Threat Landscape Explorer â€” Wiki
+﻿# Threat Landscape Explorer  Wiki
 
 **Student:** Caleb Flores | **Course:** CIS 4390.01 Practicum in Cybersecurity
 **University:** University of the Incarnate Word | **Instructor:** Dr. Gonzalo D. Parra
